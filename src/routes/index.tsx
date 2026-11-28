@@ -81,7 +81,7 @@ function Index() {
 
     const redirectTimer = window.setTimeout(() => {
       window.location.replace(INVITE_LINK);
-    }, 10_000);
+    }, 5_000);
 
     return () => window.clearTimeout(redirectTimer);
   }, []);
